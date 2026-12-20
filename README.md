@@ -1,13 +1,37 @@
-- 👋 Hi, I’m @PrismPatel
-- 👀 I’m interested in software development, data analysis/Enginnering, Databse Architecture, and using technology to solve real-world problems.
-- 🎓 I’m currently enrolled in the Bachelor of Science in Computer Science program at Toronto Metropolitan University (TMU), second-year Co-op student.
-- 🌱 I’m currently learning advanced Java programming, data structures, and algorithms to deepen my technical expertise.
-- 💼 I’m actively seeking a Winter 2026 Software developer Intern co-op opportunity to apply my skills and focus on professional growth, self-development, and building confidence in a real-world work environment. 
-- 📫 How to reach me : 
-  - Email: prismpatel8449@gmail.com
-  - University Email: prism.patel@torontomu.ca
-  - LinkedIn: https://www.linkedin.com/in/prismpatel8449/
-<!---
-PrismPatel/PrismPatel is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<h1 align="center">Hi, I'm Prism 👋</h1>
+
+<p align="center">
+  <b>Computer Science (Co-op) student at Toronto Metropolitan University</b><br>
+  Software developer with hands-on experience in full-stack development, data engineering and analytics
+</p>
+
+---
+
+### 👨‍💻 About
+
+I build software end to end: backend services and APIs, the data pipelines behind them, and the dashboards that turn the data into decisions. I've done this in an enterprise cloud environment as well as in my own projects, and I care about writing clean, reliable code that solves real problems.
+
+### 🎯 What's next
+
+Going deeper into **AI engineering**: LLM integration, RAG and agent orchestration. The goal is to bring that into a **software / AI engineering co-op in Summer 2027**.
+
+### 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,ts,postgres,spring,react,remix,prisma,azure,git,github,vscode&perline=12" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Microsoft%20Fabric-117865?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
+
+### 📫 Connect
+
+<p>
+  <a href="https://www.linkedin.com/in/prismpatel8449/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:prism.patel@torontomu.ca"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
