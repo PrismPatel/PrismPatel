@@ -33,5 +33,5 @@ Going deeper into **AI engineering**: LLM integration, RAG and agent orchestrati
 
 <p>
   <a href="https://www.linkedin.com/in/prismpatel8449/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:prism.patel@torontomu.ca"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:prismpatel8449@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
